@@ -1,0 +1,30 @@
+[submodule "auth-service"]
+	path = auth-service
+	url = git@github.com:MuhammadMiftaa/Aurify-Auth.git
+[submodule "analytics-service"]
+	path = analytics-service
+	url = git@github.com:MuhammadMiftaa/Aurify-Analytics.git
+[submodule "wallet-service"]
+	path = wallet-service
+	url = git@github.com:MuhammadMiftaa/Aurify-Wallet.git
+[submodule "transaction-service"]
+	path = transaction-service
+	url = git@github.com:MuhammadMiftaa/Aurify-Transaction.git
+[submodule "investment-service"]
+	path = investment-service
+	url = git@github.com:MuhammadMiftaa/Aurify-Investment.git
+[submodule "web-bff-service"]
+	path = web-bff-service
+	url = git@github.com:MuhammadMiftaa/Aurify-Web-BFF.git
+[submodule "web-dashboard"]
+	path = web-dashboard
+	url = git@github.com:MuhammadMiftaa/Aurify-Web.git
+[submodule "landing-page"]
+	path = landing-page
+	url = git@github.com:MuhammadMiftaa/Aurify-Landing-Page.git
+[submodule "protobuf"]
+	path = protobuf
+	url = git@github.com:MuhammadMiftaa/Aurify-Protobuf.git
+[submodule "progress"]
+	path = progress
+	url = git@github.com:MuhammadMiftaa/Aurify-Progress.git
